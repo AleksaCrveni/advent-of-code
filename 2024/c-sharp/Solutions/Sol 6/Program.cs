@@ -39,7 +39,7 @@ void P1(char[,] grid)
     if (!traveledPositions.Contains((i, j)))
       traveledPositions.Add((i, j));
   }
-  Console.WriteLine($"P1 Result is {traveledPositions.Count -1}");
+  Console.WriteLine($"P1 Result is {traveledPositions.Count}");
 }
 // Returns position after moving
 (int, int) MoveNext(int i , int j, ref DIR dir, char[,] grid)
